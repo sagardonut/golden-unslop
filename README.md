@@ -1,14 +1,28 @@
 # Golden Unslop
 
-**Make AI-built interfaces work well and look deliberately designed.**
+**Better behavior. Deliberate design.**
 
-Golden Unslop is a reusable agent skill that combines **Shneiderman’s eight golden rules of interface design** with **Unslop’s visual refinement method**. It gives an AI assistant a structured way to build, audit, and improve interfaces: understand the task, fix interaction problems, then refine the visual design.
+Give your AI assistant a practical design process: make the interface work for people, then make every visual choice fit the product.
 
-The skill is Markdown instructions, reference material, and an optional browser capture script. It is framework-independent and does not install a component library, generate an application by itself, or require a particular model provider.
+Golden Unslop combines **Shneiderman’s eight golden rules** with **Unslop’s nine visual passes**. Use it to build a new flow, improve an existing screen, or get an honest review before changing anything.
 
-[Read the skill](SKILL.md) · [Behavior rules](references/golden-rules.md) · [Visual method](references/visual-passes.md) · [Contributing](CONTRIBUTING.md) · [License](LICENSE)
+**[Install the skill](#install)** · [Try a prompt](#use-it) · [Read the instructions](SKILL.md)
 
-## Contents
+Works through Markdown instructions and supporting references. No build step or npm install is needed for the core skill.
+
+---
+
+## Start here
+
+| What brings you here? | Your next step |
+| --- | --- |
+| “I want to try it.” | [Install for your assistant](#install) |
+| “My UI needs work.” | [Choose a ready-to-use prompt](#use-it) |
+| “What makes this different?” | [Meet the two foundations](#concept-and-how-it-was-assembled) |
+| “I want to understand the process.” | [Follow the workflow](#the-workflow) |
+
+<details>
+<summary>Explore the full guide</summary>
 
 - [Why this exists](#why-this-exists)
 - [Concept and how it was assembled](#concept-and-how-it-was-assembled)
@@ -22,6 +36,8 @@ The skill is Markdown instructions, reference material, and an optional browser 
 - [Contributing and checks](#contributing-and-checks)
 - [Publishing this repository](#publishing-this-repository)
 - [Credits and license](#credits-and-license)
+
+</details>
 
 ## Why this exists
 
@@ -39,11 +55,25 @@ For example, improving an orders page means checking whether a failed request pr
 
 The name describes the two foundations: **Golden** refers to the golden rules of interface design; **Unslop** refers to Damir Sokolovsky’s method for refining AI-generated UI.
 
-This is an adaptation and integration of existing ideas. It does not claim to invent either foundation. The explanation below describes the composition visible in this repository, rather than an undocumented chronology, model transcript, or research study.
+The idea is straightforward: combine guidance about how an interface behaves with guidance about how it looks. The contribution here is the shared workflow that makes those two methods work together. This is an adaptation of credited sources; the account below explains its construction, not an undocumented development history.
 
 ### Foundation 1: interaction behavior
 
+<a href="https://www.cs.umd.edu/~ben/goldenrules.html">
+  <img src="assets/ben-shneiderman.jpg" alt="Ben Shneiderman smiling during a visit to UNC Charlotte in 2011" width="160">
+</a>
+
+**Ben Shneiderman · The eight golden rules**
+
+Think of the person using your interface: can they tell what happened, recover from a mistake, and finish without remembering information from another screen? Shneiderman’s rules provide the starting point for those questions.
+
+<sub>Photo: Robert Kosara, UNC Charlotte, 2011. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ben_Shneiderman_at_UNCC_%283x4_cropped%29.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Existing crop by Wabbuh; displayed without further editing.</sub>
+
+
 [Shneiderman’s golden rules](https://www.cs.umd.edu/~ben/goldenrules.html) provide the behavioral foundation. This skill uses the shortcuts-focused formulation represented in its source material. Later formulations broaden rule 2 to universal usability and emphasize error prevention in rule 5; the wording here is not presented as a verbatim reproduction of the latest edition.
+
+<details>
+<summary>Explore the eight rules and what they mean in practice</summary>
 
 The repository turns each rule into practical questions, common AI-output failures, and corrective actions:
 
@@ -59,6 +89,8 @@ The repository turns each rule into practical questions, common AI-output failur
 | Reduced memory load | Keep labels, choices, and needed information visible |
 
 These are applied heuristics, not a substitute for studying real users or testing accessibility.
+
+</details>
 
 ### Foundation 2: visual craft
 
@@ -102,13 +134,14 @@ git clone https://github.com/sagardonut/golden-unslop.git
 cd golden-unslop
 ```
 
-### Claude Code
+<details>
+<summary><strong>Claude Code</strong></summary>
 
 From the extracted repository directory, copy the skill into a new personal skill folder:
 
 ```bash
 mkdir -p "$HOME/.claude/skills/golden-unslop"
-cp -R SKILL.md LICENSE README.md CONTRIBUTING.md references scripts "$HOME/.claude/skills/golden-unslop/"
+cp -R SKILL.md LICENSE README.md CONTRIBUTING.md references scripts assets "$HOME/.claude/skills/golden-unslop/"
 ```
 
 For a project-specific installation, use `.claude/skills/golden-unslop/` inside the target project instead. If a folder already exists, review its contents before replacing files.
@@ -121,13 +154,17 @@ Invoke it with:
 
 See the [Claude Code skills documentation](https://code.claude.com/docs/en/skills) for discovery, scope, and environment-specific behavior.
 
-### Codex
+</details>
+
+
+<details>
+<summary><strong>Codex</strong></summary>
 
 Current Codex documentation lists `~/.agents/skills/` for personal skills and `.agents/skills/` for repository skills. From the extracted repository:
 
 ```bash
 mkdir -p "$HOME/.agents/skills/golden-unslop"
-cp -R SKILL.md LICENSE README.md CONTRIBUTING.md references scripts "$HOME/.agents/skills/golden-unslop/"
+cp -R SKILL.md LICENSE README.md CONTRIBUTING.md references scripts assets "$HOME/.agents/skills/golden-unslop/"
 ```
 
 Invoke the skill by name, for example:
@@ -138,15 +175,24 @@ Use $golden-unslop to review the settings page. Preserve the existing brand and 
 
 Use your client’s skill selector to confirm discovery. Installation paths can differ in older or managed environments; consult the [Codex skill documentation](https://developers.openai.com/codex/skills) for your setup.
 
-### Other assistants
+</details>
+
+
+<details>
+<summary><strong>Other assistants</strong></summary>
 
 For an assistant that can read files, point it to `SKILL.md` and make the referenced files available. For a chat-only tool, provide the entry point and the references relevant to your task. Automatic invocation, browser access, and script execution depend on the host; they are not guaranteed by this repository.
 
+</details>
+
 ## Use it
+
+Open the example closest to your task, copy it, and replace the product details with your own.
 
 Give the assistant the actual screen or source path, the people using it, their main task, and what must stay unchanged. Explicitly say whether you want critique, implementation, or both.
 
-### Review without edits
+<details>
+<summary><strong>Review without edits</strong></summary>
 
 ```text
 Use Golden Unslop to audit our orders page.
@@ -155,7 +201,11 @@ Report behavior and visual findings separately, with severity and file locations
 Do not edit files.
 ```
 
-### Improve an existing flow
+</details>
+
+
+<details>
+<summary><strong>Improve an existing flow</strong></summary>
 
 ```text
 Use Golden Unslop to improve the account settings flow.
@@ -164,7 +214,11 @@ Check saving, validation, network failure, cancellation, and keyboard use.
 Show the direction and interaction contract before implementing changes.
 ```
 
-### Build a new interface
+</details>
+
+
+<details>
+<summary><strong>Build a new interface</strong></summary>
 
 ```text
 Use Golden Unslop to build a booking form in the current project.
@@ -174,7 +228,11 @@ Include loading, unavailable slots, validation errors, and booking confirmation.
 Use the existing stack and design tokens.
 ```
 
-### Authorize implementation up front
+</details>
+
+
+<details>
+<summary><strong>Authorize implementation up front</strong></summary>
 
 ```text
 Use Golden Unslop to audit and fix this dashboard.
@@ -183,9 +241,23 @@ Keep the product branding, existing features, and accessibility conventions.
 Report what changed and distinguish tested behavior from unverified behavior.
 ```
 
+</details>
+
 The skill normally pauses after presenting the direction and contract. Its instructions allow that wait to be skipped when the user has already authorized proceeding.
 
 ## The workflow
+
+```mermaid
+flowchart TD
+    A[Understand the people and task] --> B[Audit behavior and appearance]
+    B --> C[Agree on direction and scope]
+    C --> D[Fix behavior]
+    D --> E[Refine visual craft]
+    E --> F[Verify the flow and report]
+```
+
+<details>
+<summary>Walk through the process, step by step</summary>
 
 1. **Inspect the real interface.** Read the rendering code and, when tools permit, inspect desktop and narrow-width renders.
 2. **Understand usage.** Identify the people, main task, and frequently repeated task.
@@ -198,9 +270,14 @@ The skill normally pauses after presenting the direction and contract. Its instr
 
 A useful final report includes the direction, interaction contract, changes in each layer, verification performed, and suggestions left outside the agreed scope. A screenshot alone does not demonstrate that error handling or undo works.
 
+</details>
+
 ## Optional page snapshots
 
 [`scripts/snapshot.mjs`](scripts/snapshot.mjs) opens a URL or local HTML file in Chromium, captures the rendered DOM, embeds readable styles and eligible assets where possible, removes script elements, and writes HTML plus a viewport screenshot.
+
+<details>
+<summary>Set up snapshots, see commands, and understand capture limits</summary>
 
 ### Dependencies
 
@@ -245,7 +322,12 @@ An output named `snapshots/original.html` also produces `snapshots/original.live
 - Local stylesheets have a disk-reading fallback, but local image and font assets can still depend on their original paths.
 - Capturing a page loads it and executes its scripts. Inspect the resulting content before sharing it, particularly if it includes private data.
 
+</details>
+
 ## Repository map
+
+<details>
+<summary>Browse the files and what each one does</summary>
 
 ```text
 golden-unslop/
@@ -254,6 +336,7 @@ golden-unslop/
 ├── LICENSE                         CC BY 4.0 license text
 ├── CONTRIBUTING.md                 Contribution scope and verification guidance
 ├── .gitignore                      Local files and generated output exclusions
+├── assets/                         README portrait and source credits
 ├── references/
 │   ├── golden-rules.md             Behavior rules, state matrix, severity scale
 │   ├── working-with-ai.md          Brief template and prompt/review patterns
@@ -269,6 +352,8 @@ golden-unslop/
 └── scripts/
     └── snapshot.mjs                Optional Playwright capture utility
 ```
+
+</details>
 
 ## Scope and limitations
 
@@ -294,11 +379,14 @@ Also check local Markdown links, required skill frontmatter, and attribution. Fo
 
 ## Publishing this repository
 
+<details>
+<summary>Maintainer notes: publish a fork or a fresh copy</summary>
+
 Create an empty GitHub repository, then run the following from your local copy if it has not already been initialized. The commands below use this project’s GitHub remote:
 
 ```bash
 git init -b main
-git add README.md SKILL.md LICENSE CONTRIBUTING.md .gitignore references scripts
+git add README.md SKILL.md LICENSE CONTRIBUTING.md .gitignore references scripts assets
 git diff --cached --stat
 git diff --cached --check
 git commit -m "Prepare Golden Unslop skill for sharing"
@@ -314,10 +402,18 @@ Suggested GitHub description:
 
 Suggested topics: `agent-skills`, `claude-code`, `codex`, `ui-design`, `ux-design`, `design-review`, `human-computer-interaction`.
 
+</details>
+
 ## Credits and license
 
 - **Ben Shneiderman:** the eight golden rules of interface design, associated with *Designing the User Interface*. See the [author’s reference page](https://www.cs.umd.edu/~ben/goldenrules.html). The existing skill also credits the Interaction Design Foundation summary as background.
 - **Damir Sokolovsky (@heydamir):** [Unslop](https://github.com/heydamir/unslop), the source of the adapted visual method and credited visual references. The bundled snapshot utility is included with that adaptation.
 - **Golden Unslop:** combines these foundations into the workflow, interaction contract, state-based audits, and AI briefing guidance described above. This adaptation does not imply endorsement by the source authors.
 
-This repository is distributed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**; see [LICENSE](LICENSE). Retain the attribution and license notices when sharing or adapting it, link to the sources, and identify your changes. The license on this repository does not grant rights to unrelated websites captured with the snapshot utility.
+The portrait of Ben Shneiderman is a separate CC0 asset; its provenance is recorded in [assets/README.md](assets/README.md).
+
+The skill and documentation in this repository are distributed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**; see [LICENSE](LICENSE). Retain the attribution and license notices when sharing or adapting it, link to the sources, and identify your changes. The license on this repository does not grant rights to unrelated websites captured with the snapshot utility.
+
+---
+
+[Back to top](#golden-unslop) · [Report an issue](https://github.com/sagardonut/golden-unslop/issues) · [Contribute](CONTRIBUTING.md)
