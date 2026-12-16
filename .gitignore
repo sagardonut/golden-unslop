@@ -1,0 +1,28 @@
+# Dependencies and local browser output
+node_modules/
+playwright-report/
+test-results/
+snapshots/
+*.live.png
+
+# Local credentials and assistant configuration
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+.claude/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Temporary files and logs
+*.log
+*.tmp
+__pycache__/
