@@ -35,6 +35,7 @@ Works through Markdown instructions and supporting references. No build step or 
 - [Scope and limitations](#scope-and-limitations)
 - [Contributing and checks](#contributing-and-checks)
 - [Publishing this repository](#publishing-this-repository)
+- [Contributors](#contributors)
 - [Credits and license](#credits-and-license)
 
 </details>
@@ -403,6 +404,18 @@ Suggested GitHub description:
 Suggested topics: `agent-skills`, `claude-code`, `codex`, `ui-design`, `ux-design`, `design-review`, `human-computer-interaction`.
 
 </details>
+
+## Contributors
+
+Golden Unslop is maintained by [Sagar (@sagardonut)](https://github.com/sagardonut), with AI assistance from **OpenAI Codex** and **Anthropic Claude**.
+
+| Contributor | Role |
+| --- | --- |
+| Sagar | Project direction and maintenance |
+| OpenAI Codex | AI contributor |
+| Anthropic Claude | AI contributor |
+
+These credits acknowledge AI-assisted development. They do not imply endorsement by OpenAI or Anthropic. The original design methods and their authors are credited below.
 
 ## Credits and license
 
