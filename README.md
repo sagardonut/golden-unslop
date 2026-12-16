@@ -6,7 +6,7 @@ Give your AI assistant a practical design process: make the interface work for p
 
 Golden Unslop combines **Shneiderman’s eight golden rules** with **Unslop’s nine visual passes**. Use it to build a new flow, improve an existing screen, or get an honest review before changing anything.
 
-**[Install the skill](#install)** · [Try a prompt](#use-it) · [Read the instructions](SKILL.md)
+**[Install the skill](#install)** · [See visual examples](#visual-examples) · [Try a prompt](#use-it) · [Read the instructions](SKILL.md)
 
 Works through Markdown instructions and supporting references. No build step or npm install is needed for the core skill.
 
@@ -17,6 +17,7 @@ Works through Markdown instructions and supporting references. No build step or 
 | What brings you here? | Your next step |
 | --- | --- |
 | “I want to try it.” | [Install for your assistant](#install) |
+| “Show me the visual approach.” | [Explore four design references](#visual-examples) |
 | “My UI needs work.” | [Choose a ready-to-use prompt](#use-it) |
 | “What makes this different?” | [Meet the two foundations](#concept-and-how-it-was-assembled) |
 | “I want to understand the process.” | [Follow the workflow](#the-workflow) |
@@ -24,6 +25,7 @@ Works through Markdown instructions and supporting references. No build step or 
 <details>
 <summary>Explore the full guide</summary>
 
+- [Visual examples](#visual-examples)
 - [Why this exists](#why-this-exists)
 - [Concept and how it was assembled](#concept-and-how-it-was-assembled)
 - [What the skill does](#what-the-skill-does)
@@ -39,6 +41,55 @@ Works through Markdown instructions and supporting references. No build step or 
 - [Credits and license](#credits-and-license)
 
 </details>
+
+## Visual examples
+
+These four screens show the visual side of the method: clear hierarchy, a product-specific idea, and room for the content to breathe. **Designs by [Damir Sokolovsky (@heydamir)](https://github.com/heydamir/unslop), from Unslop, CC BY 4.0.** They are upstream references, not Golden Unslop results or before-and-after comparisons.
+
+Click an image to inspect it at full size. Open the additional examples for different visual directions.
+
+### A landing page that explains the product
+
+[![Ember invoicing landing page with a paper plane made of currency symbols, invoice status labels, and a dashboard preview](references/refs/unslop-hero-after.webp)](references/refs/unslop-hero-after.webp)
+
+**Notice:** the headline describes the job, the invoice labels connect the illustration to that job, and a product preview grounds the promise in an interface.
+
+**Apply the idea:** choose a visual that helps explain your own product. Keep the main action easy to find and leave enough quiet space for the message.
+
+<details>
+<summary><strong>Explore an app dashboard: hierarchy and readable data</strong></summary>
+
+[![Ember dashboard detail showing labeled navigation, a keyboard shortcut, payment cards, revenue figures, and a multiseries chart](references/refs/unslop-dashboard-after.webp)](references/refs/unslop-dashboard-after.webp)
+
+**Notice:** navigation labels align, the search shortcut is visible, and the figures stand apart from their supporting text. Color is concentrated in the chart and plan markers.
+
+**Apply the idea:** establish a reading order before adding detail. For an actual dashboard, also verify that chart series are identifiable and that loading, empty, and error states work; a screenshot cannot demonstrate those behaviors.
+
+</details>
+
+<details>
+<summary><strong>Explore an editorial direction: Beacon</strong></summary>
+
+[![Beacon incident-monitoring landing page with a blue engraved lighthouse, serif headline, and two clear calls to action](references/refs/beacon-engraving.webp)](references/refs/beacon-engraving.webp)
+
+**Notice:** the lighthouse, blue ink, and serif headline belong to one coherent visual idea. The illustration leaves open space for the message and actions.
+
+**Apply the idea:** carry a chosen visual language through type, imagery, and copy. Derive the subject from your product rather than borrowing the lighthouse.
+
+</details>
+
+<details>
+<summary><strong>Explore a softer direction: Meadow</strong></summary>
+
+[![Meadow footer with a large wordmark behind grassy hills and navigation links arranged against an open sky](references/refs/meadow-3d.webp)](references/refs/meadow-3d.webp)
+
+**Notice:** the landscape and oversized wordmark form a memorable closing scene while the navigation stays grouped and readable above it.
+
+**Apply the idea:** reserve expressive imagery for a place where it supports the product’s character. It does not mean every section needs a scene or decorative objects.
+
+</details>
+
+**The behavior layer still comes first.** Use these images to study composition, not as proof of usability or templates to copy. [Read the behavior checklist](references/golden-rules.md) and [explore the visual reference notes](references/refs.md).
 
 ## Why this exists
 
